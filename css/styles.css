@@ -1,0 +1,48 @@
+body {
+            background-color: #BBDCE5;
+        }
+
+        hr {
+            border-style: none;
+            border-top-style: dotted;
+            border-width: 9px;
+            width: 5%;
+
+        }
+        h3 ,h1{
+            text-shadow: 0 0 3px #FF0000;
+            color: #ECEEDF;
+        }
+        img {
+            border-radius: 50%;
+            border: 5px solid #96946d;
+}
+img:hover {
+    transform: scale(1.5);
+    transition: transform 1s;
+}
+ h3:hover {
+    color: #fff200;
+}
+h1:hover {
+    color: #eab6b6;
+}
+
+
+/***************************************CLASS SELECTORS***************************************/
+
+.table {
+     border: 1px solid black;
+    font-size: 20px;
+    background-color: #E3F6F5;
+    box-shadow: 5px 5px 5px grey;
+                   
+}
+
+
+
+/***************************************ID SELECTORS***************************************/
+/* #h3 {
+    color: #4A235A;
+  
+} */
